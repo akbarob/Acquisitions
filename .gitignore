@@ -4,3 +4,4 @@ node_modules
 !.env.neon-local.example
 !.env.production.example
 .neon
+.neon_local/

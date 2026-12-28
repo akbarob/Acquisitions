@@ -2,9 +2,10 @@
 
 ## Run locally with Docker and Neon Local
 
-Neon Local is a proxy to Neon Cloud that creates a temporary branch for the
-container. It is not a local Postgres server. The app connects to the proxy on
-the Compose network using `postgres://neon:npg@neon-local:5432/neondb`.
+Neon Local is a proxy to Neon Cloud, not a local Postgres server. The dev
+Compose configuration keeps a branch for the current Git branch and reuses it
+across container restarts. The app connects to the proxy on the Compose network
+using `postgres://neon:npg@neon-local:5432/neondb`.
 
 1. Run the development setup script:
 
@@ -21,15 +22,16 @@ the Compose network using `postgres://neon:npg@neon-local:5432/neondb`.
 
 The API is available at <http://localhost:8080>. `NEON_LOCAL=true` switches
 the serverless driver to Neon Local's HTTP SQL endpoint; the API key is passed
-only to the Neon Local container. Stop the stack with `Ctrl+C`, then run:
+only to the Neon Local container. The persistent branch is based on
+`PARENT_BRANCH_ID` and is retained when the container stops. Stop the stack
+with `Ctrl+C`, then run:
 
    ```sh
    docker compose -f docker-compose.dev.yml down
    ```
 
-   Neon Local removes its ephemeral branch when its container stops. To create
-   an independent branch for another dev or test stack, use a distinct Compose
-   project name and host port:
+   To create an independent branch for another dev or test stack, use a distinct
+   Compose project name and host port:
 
    ```sh
    APP_HOST_PORT=8081 docker compose -p acquisitions-test -f docker-compose.dev.yml up

@@ -23,6 +23,8 @@ ensure_env_file() {
 ensure_env_file .env.development .env.development.example # App settings, including its local database URL.
 ensure_env_file .env.neon-local .env.neon-local.example # Neon Local credentials and branch settings.
 
+mkdir -p .neon_local # Store Neon Local's branch metadata so it can reuse the branch after restarts.
+
 # Print one value from an env file without displaying the rest of the file.
 env_value() {
     awk -v key="$2" '
@@ -81,7 +83,7 @@ fi
 
 docker compose -f docker-compose.dev.yml config --quiet # Check Compose syntax and required values without starting containers.
 
-echo "Neon Local will create a temporary dev branch." # Explain that this is isolated development data.
+echo "Neon Local will reuse a persistent dev branch for the current Git branch." # Explain the branch lifecycle.
 echo "The API will be available at http://localhost:${APP_HOST_PORT:-8080}." # Show the host port; defaults to 8080.
 echo "Press Ctrl+C to stop the development stack." # Explain how to stop the foreground Compose command.
 exec docker compose -f docker-compose.dev.yml up --build # Build and run the app plus Neon Local; replace this script process.

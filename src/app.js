@@ -15,30 +15,43 @@ app.use(express.urlencoded({ extended: true }));
 
 app.use(cookieParser());
 app.use(
-  morgan('combined', {
-    stream: { write: (message) => logger.info(message.trim()) },
-  }),
+    morgan('combined', {
+        stream: { write: (message) => logger.info(message.trim()) },
+    }),
 );
 
-app.get('/', withArcjetRouteProtection((req, res) => {
-  logger.info('Received request at / endpoint');
-  res.status(200).send('Hello, World! from aquisitions-api');
-}));
+app.get(
+    '/',
+    withArcjetRouteProtection((req, res) => {
+        logger.info('Received request at / endpoint');
+        res.status(200).send('Hello, World! from aquisitions-api');
+    }),
+);
 
-app.get('/health', withArcjetRouteProtection((req, res) => {
-  logger.info('Received request at /health endpoint');
-  res.status(200).json({
-    status: 'ok',
-    timestamp: new Date().toISOString(),
-    uptime: process.uptime(),
-  });
-}));
+const healthCheck = (req, res) => {
+    logger.info('Received request at /health endpoint');
+    res.status(200).json({
+        status: 'ok',
+        timestamp: new Date().toISOString(),
+        uptime: process.uptime(),
+    });
+};
 
-app.get('/api', withArcjetRouteProtection((req, res) => {
-  logger.info('Received request at /api endpoint');
-  res.status(200).json({ message: 'API is running' });
-}));
+app.get('/health', withArcjetRouteProtection(healthCheck));
+app.get('/api/health', withArcjetRouteProtection(healthCheck));
+
+app.get(
+    '/api',
+    withArcjetRouteProtection((req, res) => {
+        logger.info('Received request at /api endpoint');
+        res.status(200).json({ message: 'API is running' });
+    }),
+);
 
 app.use('/api/auth', (await import('#routes/auth.route.js')).default);
+
+if (process.env.NODE_ENV === 'development') {
+    app.use('/api/users', (await import('#routes/users.route.js')).default);
+}
 
 export default app;

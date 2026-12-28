@@ -1,7 +1,6 @@
 import jwt from 'jsonwebtoken';
 
-const JWT_SECRET =
-    process.env.JWT_SECRET || 'your-secret-key-please-change-this';
+const JWT_SECRET = process.env.JWT_SECRET;
 
 const JWT_EXPIRATION = '1h'; // Token expiration time
 
