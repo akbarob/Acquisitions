@@ -1,0 +1,10 @@
+services:
+  app:
+    build:
+      context: .
+      target: production
+    env_file:
+      - .env.production
+    ports:
+      - "${APP_HOST_PORT:-8080}:8080"
+    restart: unless-stopped

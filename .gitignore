@@ -1,3 +1,6 @@
 node_modules
 .env*
+!.env.development.example
+!.env.neon-local.example
+!.env.production.example
 .neon

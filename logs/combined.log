@@ -1,0 +1,347 @@
+{"level":"info","message":"Received request at / endpoint","service":"aquisitions-api","timestamp":"2026-12-24T13:26:31.506Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:13:26:31 +0000] \"GET / HTTP/1.1\" 200 13 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36\"","service":"aquisitions-api","timestamp":"2026-12-24T13:26:31.519Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:13:26:31 +0000] \"GET /favicon.ico HTTP/1.1\" 404 150 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36\"","service":"aquisitions-api","timestamp":"2026-12-24T13:26:31.594Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:13:26:43 +0000] \"GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1\" 404 187 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36\"","service":"aquisitions-api","timestamp":"2026-12-24T13:26:43.307Z"}
+{"level":"info","message":"Received request at / endpoint","service":"aquisitions-api","timestamp":"2026-12-24T13:26:47.964Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:13:26:47 +0000] \"GET / HTTP/1.1\" 200 34 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36\"","service":"aquisitions-api","timestamp":"2026-12-24T13:26:47.968Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:13:26:47 +0000] \"GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1\" 404 187 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36\"","service":"aquisitions-api","timestamp":"2026-12-24T13:26:47.988Z"}
+{"level":"info","message":"Received request at / endpoint","service":"aquisitions-api","timestamp":"2026-12-24T13:27:00.710Z"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [24/Dec/2026:13:27:00 +0000] \"GET / HTTP/1.1\" 200 34 \"-\" \"curl/8.14.1\"","service":"aquisitions-api","timestamp":"2026-12-24T13:27:00.711Z"}
+{"level":"info","message":"Received request at /api endpoint","service":"aquisitions-api","timestamp":"2026-12-24T13:32:07.209Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:13:32:07 +0000] \"GET /api HTTP/1.1\" 200 28 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36\"","service":"aquisitions-api","timestamp":"2026-12-24T13:32:07.218Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:13:32:07 +0000] \"GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1\" 404 187 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36\"","service":"aquisitions-api","timestamp":"2026-12-24T13:32:07.244Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T13:32:11.687Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:13:32:11 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36\"","service":"aquisitions-api","timestamp":"2026-12-24T13:32:11.690Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:13:32:11 +0000] \"GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1\" 404 187 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36\"","service":"aquisitions-api","timestamp":"2026-12-24T13:32:11.711Z"}
+{"level":"info","message":"Received request at /api endpoint","service":"aquisitions-api","timestamp":"2026-12-24T13:35:54.362Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:13:35:54 +0000] \"GET /api HTTP/1.1\" 200 28 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T13:35:54.365Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T13:36:02.116Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:13:36:02 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T13:36:02.117Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:13:36:25 +0000] \"POST /api/auth/login HTTP/1.1\" 500 1397 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T13:36:25.593Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:14:09:45 +0000] \"POST /api/auth/register HTTP/1.1\" 500 1351 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T14:09:45.710Z"}
+{"error":{},"level":"error","message":"Failed to register user","service":"aquisitions-api","timestamp":"2026-12-24T14:10:53.474Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:14:10:53 +0000] \"POST /api/auth/register HTTP/1.1\" 500 1417 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T14:10:53.478Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:14:11:32 +0000] \"POST /api/auth/register HTTP/1.1\" 400 172 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T14:11:32.588Z"}
+{"error":{},"level":"error","message":"Failed to register user","service":"aquisitions-api","timestamp":"2026-12-24T14:13:03.974Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:14:13:03 +0000] \"POST /api/auth/register HTTP/1.1\" 500 1354 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T14:13:03.976Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:14:15:07 +0000] \"POST /api/auth/register HTTP/1.1\" 201 209 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T14:15:07.334Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:14:28:05 +0000] \"POST /api/auth/register HTTP/1.1\" 201 209 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T14:28:05.708Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:00:40 +0000] \"POST /api/auth/login HTTP/1.1\" 200 208 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:00:40.772Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:00 +0000] \"POST /health HTTP/1.1\" 404 146 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:00.280Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:01 +0000] \"POST /healthz HTTP/1.1\" 404 147 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:01.815Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:07 +0000] \"GET /healthz HTTP/1.1\" 404 146 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:07.670Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:12.164Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:12 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:12.168Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:35 +0000] \"GET /ready HTTP/1.1\" 404 144 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:35.335Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:37 +0000] \"GET /readyz HTTP/1.1\" 404 145 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:37.893Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:50.929Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:50 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:50.930Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:51.584Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:51 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:51.585Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:51.733Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:51 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:51.735Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:51.898Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:51 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:51.899Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:52.044Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:52 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:52.044Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:52.201Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:52 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:52.202Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:52.346Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:52 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:52.347Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:52.479Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:52 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:52.485Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:52.629Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:52 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:52.630Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:52.767Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:52 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:52.768Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:52.913Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:52 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:52.914Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:53.050Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:53 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:53.051Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:53.197Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:53 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:53.198Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:53.333Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:53 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:53.334Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:53.486Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:53 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:53.487Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:53.616Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:53 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:53.617Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:53.761Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:53 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:53.762Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:53.913Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:53 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:53.914Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:54.044Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:54 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:54.046Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:54.195Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:54 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:54.196Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:54.345Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:54 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:54.346Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:54.483Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:54 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:54.484Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:54.629Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:54 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:54.630Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:54.779Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:54 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:54.780Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:54.929Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:54 +0000] \"GET /health HTTP/1.1\" 200 73 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:54.930Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:55.079Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:55 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:55.080Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:55.227Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:55 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:55.229Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:55.379Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:55 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:55.380Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:55.517Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:55 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:55.518Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:55.680Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:55 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:55.681Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:55.815Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:55 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:55.815Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:55.962Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:55 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:55.964Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:56.112Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:56 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:56.114Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:56.268Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:56 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:56.269Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:56.412Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:56 +0000] \"GET /health HTTP/1.1\" 200 73 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:56.413Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:56.564Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:56 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:56.565Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:56.857Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:56 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:56.858Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:56.995Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:56 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:56.996Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:57.127Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:57 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:57.128Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:57.281Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:57 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:57.282Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:57.429Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:57 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:57.430Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:57.744Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:57 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:57.745Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:57.878Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:57 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:57.879Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:58.034Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:58 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:58.035Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:58.237Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:58 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:58.238Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:58.396Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:58 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:58.397Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:58.544Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:58 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:58.546Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:58.699Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:58 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:58.700Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:58.846Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:58 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:58.847Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:58.997Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:58 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:58.998Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:59.129Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:59 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:59.130Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:59.280Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:59 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:59.281Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:59.430Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:59 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:59.431Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:59.579Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:59 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:59.580Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:59.713Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:59 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:59.714Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:59.834Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:59 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:59.835Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:32:59.965Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:32:59 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:32:59.965Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:00.083Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:00 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:00.084Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:00.218Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:00 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:00.219Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:00.346Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:00 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:00.347Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:00.467Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:00 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:00.468Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:00.579Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:00 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:00.580Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:00.716Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:00 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:00.717Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:00.834Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:00 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:00.835Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:00.949Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:00 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:00.950Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:01.079Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:01 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:01.081Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:01.198Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:01 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:01.199Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:01.347Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:01 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:01.348Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:01.617Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:01 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:01.617Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:01.752Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:01 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:01.752Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:01.896Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:01 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:01.897Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:02.044Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:02 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:02.045Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:02.216Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:02 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:02.217Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:02.388Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:02 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:02.390Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:02.725Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:02 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:02.726Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:02.865Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:02 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:02.867Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:03.012Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:03 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:03.013Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:03.167Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:03 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:03.168Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:03.312Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:03 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:03.313Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:03.451Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:03 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:03.452Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:03.614Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:03 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:03.615Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:03.764Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:03 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:03.764Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:03.915Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:03 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:03.915Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:04.070Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:04 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:04.071Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:04.213Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:04 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:04.214Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:04.363Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:04 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:04.364Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:04.525Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:04 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:04.526Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:04.664Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:04 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:04.665Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:04.813Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:04 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:04.815Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:04.946Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:04 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:04.947Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:05.103Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:05 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:05.104Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:05.249Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:05 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:05.249Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:05.397Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:05 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:05.404Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:05.551Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:05 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:05.552Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:05.701Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:05 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:05.702Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:05.819Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:05 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:05.820Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:05.963Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:05 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:05.964Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:06.102Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:06 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:06.103Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:06.247Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:06 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:06.249Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:06.368Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:06 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:06.369Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:06.514Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:06 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:06.514Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:06.647Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:06 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:06.648Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:06.779Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:06 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:06.780Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:06.930Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:06 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:06.930Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:07.062Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:07 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:07.062Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:07.184Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:07 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:07.185Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:07.330Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:07 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:07.332Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:07.464Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:07 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:07.465Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:07.603Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:07 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:07.603Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:07.767Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:07 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:07.768Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:08.011Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:08 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:08.012Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:08.148Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:08 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:08.148Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:08.283Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:08 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:08.283Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:08.439Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:08 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:08.440Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:08.584Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:08 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:08.585Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:08.747Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:08 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:08.748Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:33:08.870Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:33:08 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:33:08.871Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:39:13.565Z"}
+{"level":"info","message":"127.0.0.1 - - [24/Dec/2026:15:39:13 +0000] \"GET /health HTTP/1.1\" 200 73 \"-\" \"node\"","service":"aquisitions-api","timestamp":"2026-12-24T15:39:13.569Z"}
+{"level":"info","message":"127.0.0.1 - - [24/Dec/2026:15:40:23 +0000] \"POST /api/auth/register HTTP/1.1\" 400 172 \"-\" \"Mozilla/5.0 ArcjetLocalCheck\"","service":"aquisitions-api","timestamp":"2026-12-24T15:40:23.424Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:41:47.427Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:41:47 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:41:47.433Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:41:47.723Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:41:47 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:41:47.724Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:41:48.394Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:41:48 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:41:48.396Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:41:48.695Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:41:48 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:41:48.696Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:41:49.109Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:41:49 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:41:49.111Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:41:49.507Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:41:49 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:41:49.507Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:41:49.863Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:41:49 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:41:49.864Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:41:50.161Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:41:50 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:41:50.161Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:41:50.479Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:41:50 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:41:50.480Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:41:50.789Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:41:50 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:41:50.790Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:41:51.139Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:41:51 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:41:51.139Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:41:51.480Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:41:51 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:41:51.481Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:41:51.792Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:41:51 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:41:51.795Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:41:52.099Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:41:52 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:41:52.099Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:41:52.439Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:41:52 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:41:52.439Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:41:52.948Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:41:52 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:41:52.949Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:41:53.308Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:41:53 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:41:53.309Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:41:53.717Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:41:53 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:41:53.719Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:41:54.081Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:41:54 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:41:54.082Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:41:54.460Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:41:54 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:41:54.461Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:41:54.845Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:41:54 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:41:54.846Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:41:55.205Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:41:55 +0000] \"GET /health HTTP/1.1\" 200 77 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:41:55.206Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:42:37.972Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:42:37 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:42:37.979Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:42:38.395Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:42:38 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:42:38.397Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:42:38.776Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:42:38 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:42:38.777Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:42:39.147Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:42:39 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:42:39.149Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:42:39.467Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:42:39 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:42:39.469Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:42:39.771Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:42:39 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:42:39.774Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:42:40.087Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:42:40 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:42:40.089Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:42:40.427Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:42:40 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:42:40.429Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:42:40.780Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:42:40 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:42:40.781Z"}
+{"level":"info","message":"Received request at /health endpoint","service":"aquisitions-api","timestamp":"2026-12-24T15:42:41.104Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:42:41 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:42:41.106Z"}
+{"level":"warn","message":"Arcjet rate limit exceeded","requestId":"req_01mambg0neec2r17qxzda2jzej","service":"aquisitions-api","timestamp":"2026-12-24T15:42:41.398Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:42:41 +0000] \"GET /health HTTP/1.1\" 429 49 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:42:41.399Z"}
+{"level":"warn","message":"Arcjet rate limit exceeded","requestId":"req_01mambg114fnhtaaq9nabnhrvt","service":"aquisitions-api","timestamp":"2026-12-24T15:42:41.772Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:42:41 +0000] \"GET /health HTTP/1.1\" 429 49 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:42:41.773Z"}
+{"level":"warn","message":"Arcjet rate limit exceeded","requestId":"req_01mambg1bnepv9q3a1h6nsf04r","service":"aquisitions-api","timestamp":"2026-12-24T15:42:42.116Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:42:42 +0000] \"GET /health HTTP/1.1\" 429 49 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:42:42.118Z"}
+{"level":"warn","message":"Arcjet rate limit exceeded","requestId":"req_01mambg1qzfzss022xy109sebm","service":"aquisitions-api","timestamp":"2026-12-24T15:42:42.510Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:42:42 +0000] \"GET /health HTTP/1.1\" 429 49 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:42:42.511Z"}
+{"level":"warn","message":"Arcjet rate limit exceeded","requestId":"req_01mambg26tfc0aq54dxqjspv32","service":"aquisitions-api","timestamp":"2026-12-24T15:42:43.010Z"}
+{"level":"info","message":"::1 - - [24/Dec/2026:15:42:43 +0000] \"GET /health HTTP/1.1\" 429 49 \"-\" \"HTTPie\"","service":"aquisitions-api","timestamp":"2026-12-24T15:42:43.012Z"}

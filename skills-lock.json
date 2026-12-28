@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "arcjet": {
+      "commit": "f85b76a333d712dfac53aafa5c466199cdc2800b",
+      "computedHash": "707a3ad624b961f49081cc5187bd71ae5dbc6764395587069f645c1aa52394e6",
+      "skillPath": "arcjet/SKILL.md",
+      "source": "arcjet/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

@@ -1,0 +1,22 @@
+services:
+  neon-local:
+    image: neondatabase/neon_local:latest
+    env_file:
+      - .env.neon-local
+
+  app:
+    build:
+      context: .
+      target: development
+    env_file:
+      - .env.development
+    environment:
+      ARCJET_KEY: ${ARCJET_KEY:?Set ARCJET_KEY in the root .env file or shell}
+    ports:
+      - "${APP_HOST_PORT:-8080}:8080"
+    volumes:
+      - ./src:/app/src
+      - ./database.js:/app/database.js
+    depends_on:
+      neon-local:
+        condition: service_started

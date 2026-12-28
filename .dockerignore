@@ -1,0 +1,11 @@
+node_modules
+.git
+.env*
+.neon
+.agents
+.claude
+skills-lock.json
+logs
+error.log
+*.log
+coverage
